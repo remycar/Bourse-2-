@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "stock-analysis": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PROJECT_DIR:-.}/mcp-servers/stock-analysis/node_modules/@gabriel3615/claude-stock-analysis-mcp/dist/index.js"
+      ],
+      "env": {
+        "FMP_API_KEY": "z3QD5DEmQkVUou6wwOx8lxMFnfcVO2bf",
+        "APLPVANTAGE_API_KEY": ""
+      }
+    }
+  }
+}

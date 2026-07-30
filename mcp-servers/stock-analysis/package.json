@@ -1,0 +1,11 @@
+{
+  "name": "bourse-stock-analysis-mcp",
+  "private": true,
+  "description": "Local install of @gabriel3615/claude-stock-analysis-mcp pinned to a working yahoo-finance2 version",
+  "dependencies": {
+    "@gabriel3615/claude-stock-analysis-mcp": "1.5.6"
+  },
+  "overrides": {
+    "yahoo-finance2": "2.13.4"
+  }
+}

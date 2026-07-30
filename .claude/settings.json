@@ -1,14 +1,15 @@
 {
-  "mcpServers": {
-    "stock-analysis": {
-      "command": "npx",
-      "args": [
-        "@gabriel3615/claude-stock-analysis-mcp@latest"
-      ],
-      "env": {
-        "FMP_API_KEY": "z3QD5DEmQkVUou6wwOx8lxMFnfcVO2bf",
-        "APLPVANTAGE_API_KEY": ""
+  "enableAllProjectMcpServers": true,
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$CLAUDE_PROJECT_DIR/.claude/hooks/session-start.sh"
+          }
+        ]
       }
-    }
+    ]
   }
 }
