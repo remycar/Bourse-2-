@@ -7,7 +7,7 @@
       ],
       "env": {
         "FMP_API_KEY": "z3QD5DEmQkVUou6wwOx8lxMFnfcVO2bf",
-        "APLPVANTAGE_API_KEY": ""
+        "ALPHA_VANTAGE_API_KEY": ""
       }
     }
   }
