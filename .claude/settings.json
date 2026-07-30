@@ -6,7 +6,7 @@
         "@gabriel3615/claude-stock-analysis-mcp@latest"
       ],
       "env": {
-        "FMP_API_KEY": "COLLE_TA_CLE_ICI",
+        "FMP_API_KEY": "z3QD5DEmQkVUou6wwOx8lxMFnfcVO2bf",
         "APLPVANTAGE_API_KEY": ""
       }
     }
