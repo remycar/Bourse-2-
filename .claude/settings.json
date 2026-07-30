@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "stock-analysis": {
+      "command": "npx",
+      "args": [
+        "@gabriel3615/claude-stock-analysis-mcp@latest"
+      ],
+      "env": {
+        "FMP_API_KEY": "COLLE_TA_CLE_ICI",
+        "APLPVANTAGE_API_KEY": ""
+      }
+    }
+  }
+}
